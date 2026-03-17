@@ -1,2 +1,2 @@
 # Python-Automacao
-Código em python para uma automação de cadastro de produtos em um site
+Código em Python para automação de cadastro de produtos em um site.
